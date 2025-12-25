@@ -1,2 +1,2 @@
-import os
-print("bb-world")
+print("Начало работы программы:")
+print("hello-world")
